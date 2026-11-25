@@ -66,7 +66,7 @@
 
 Shuffle is an AI‑powered social media manager that creates, schedules, and publishes posts across multiple platforms, answers customer inquiries, and lets users approve content via text or a web interface. Positioned as a social media manager for AI agents, it helps brands automate their online presence while retaining human oversight, enabling efficient, AI‑driven engagement with audiences.
 
-**Areas:** AI · Social Media · Automation · Marketing · SaaS
+**Areas:** Artificial Intelligence · Social Media · Automation · Marketing · Software-as-a-Service
 
 ## Shuffle on APIs.io
 
@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Addshuffle Com Agentic Access](https://apis.io/agentic-access/addshuffle-com/addshuffle-com-agentic-access/)
+- [Shuffle Agentic Access](https://apis.io/agentic-access/addshuffle-com/addshuffle-com-agentic-access/)
 
 #### JSON Schema (5)
 
@@ -116,26 +116,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Addshuffle Com Authentication](https://apis.io/security/addshuffle-com/addshuffle-com-authentication/)
-- [Addshuffle Com Domain Security](https://apis.io/security/addshuffle-com/addshuffle-com-domain-security/)
+- [Shuffle Authentication](https://apis.io/security/addshuffle-com/addshuffle-com-authentication/)
+- [Shuffle Domain Security](https://apis.io/security/addshuffle-com/addshuffle-com-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Addshuffle Com Scopes](https://apis.io/scopes/addshuffle-com/addshuffle-com-scopes/)
+- [Shuffle Scopes](https://apis.io/scopes/addshuffle-com/addshuffle-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Addshuffle Com Plans Pricing](https://apis.io/plans/addshuffle-com/addshuffle-com-plans-pricing/)
+- [Shuffle Plans Pricing](https://apis.io/plans/addshuffle-com/addshuffle-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Addshuffle Com Rate Limits](https://apis.io/rate-limits/addshuffle-com/addshuffle-com-rate-limits/)
+- [Shuffle Rate Limits](https://apis.io/rate-limits/addshuffle-com/addshuffle-com-rate-limits/)
 
 ## Where to find this API
 
@@ -149,25 +149,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.3** — developing · rubric 0.25.0 · scored 2026-10-31
+**Kin Score 44.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 56.3 |
-| Contract governance | 70.9 |
+| Discoverability | 73.2 |
+| Contract quality | 59.4 |
+| Contract governance | 19.7 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 27.9 |
-| Access clarity | 60.0 |
+| Access clarity | 66.0 |
 
-**Agent readiness 53.7** — agent-ready (gated down from agent-native)
+**Agent readiness 45.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
@@ -185,8 +185,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/addshuffle-com/](https://apis.io/providers/addshuffle-com/).
 
